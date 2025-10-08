@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Clima</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <form id="pesquisa">
+            <!-- Ícone de localização para dar contexto -->
+            <i class="fa-solid fa-location-crosshairs"></i>
+            <input type="pesquisa"
+                   name="cidade_nome"
+                   id="cidade_nome"
+                   placeholder="Buscar cidade">
+            <button type="submit">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </form>
+        <!-- Área que mostra as informações do clima -->
+        <div id="weather">
+            <h1 id="titulo">Paulo Afonso, BR</h1>
+
+            <div id="infos">
+                <!-- Bloco principal da temperatura -->
+                <div id="temp">
+                    <!-- Ícone do clima  -->
+                    <img id="temp_img" src="http://openweathermap.org/img/wn/04d@2x.png">
+                    <div>
+                        <!-- Valor da temperatura atual -->
+                        <p id="temp_value">
+                            40 <sup>°C</sup>
+                        </p>
+                        <!-- Descrição do clima -->
+                        <p id="temp_description">
+                            Ensolarado
+                        </p>
+                    </div>
+                </div>
+                <!-- Bloco com outras informações do clima -->
+                <div id="other_infos">
+                    <!-- Temperatura máxima -->
+                    <div class="info">
+                        <i id="temp_max_icon" class="fa-solid fa-temperature-high"></i>
+                        <div>
+                            <h2>Temp. Max</h2>
+                            <p id="temp_max">
+                                40 <sup>°C</sup>
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Temperatura mínima -->
+                    <div class="info">
+                        <i id="temp_min_icon" class="fa-solid fa-temperature-low"></i>
+                        <div>
+                            <h2>Temp. Min</h2>
+                            <p id="temp_min">
+                                40 <sup>°C</sup>
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Umidade do ar -->
+                    <div class="info">
+                        <i id="humidity_icon" class="fa-solid fa-droplet"></i>
+                        <div>
+                            <h2>Umidade</h2>
+                            <p id="humidity">
+                                40%
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Velocidade do vento -->
+                    <div class="info">
+                        <i id="wind_icon" class="fa-solid fa-wind"></i>
+                        <div>
+                            <h2>Vento</h2>
+                            <p id="wind">
+                                20 km/h
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Área para mostrar alertas e mensagens ao usuário -->
+        <div id="alert"></div>
+    </div>
+    <!-- Script principal do projeto -->
+    <script src="script.js"></script>
+</body>
+</html>

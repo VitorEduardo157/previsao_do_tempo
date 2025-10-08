@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Alumni+Sans+Pinstripe:ital@0;1&family=Cinzel+Decorative:wght@400;700;900&family=Poiret+One&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Cinzel Decorative", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Centraliza o conteúdo na tela e aplica fundo em degradê */
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(#0345ad, #5d8bff);
+}
+
+/* Esconde a área do clima por padrão */
+#weather {
+    display: none;
+}
+
+#weather.show {
+    display: block;
+}
+
+@media (max-width: 600px) {
+#container {
+    max-width: 98vw;
+    padding: 8px;
+    border-radius: 10px;
+}
+#pesquisa {
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px;
+}
+#pesquisa input {
+    font-size: 18px;
+    width: 100%;
+}
+#weather h1, #titulo {
+    font-size: 1.2rem;
+}
+#temp_value {
+    font-size: 32px;
+    line-height: 36px;
+}
+#other_infos {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin-top: 16px;
+}
+#temp {
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px;
+}
+#temp_img {
+    width: 60px;
+    height: 60px;
+}
+}
+
+#container{
+    background-color: #f0f8ff;
+    border-radius: 20px;
+    padding: 18px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.1);
+}
+
+#pesquisa{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #bdbdbd;
+    border-radius: 10px;
+    padding: 4px 10px;
+}
+
+#pesquisa input{
+    border: none;
+    background-color: transparent;
+    font-size: 16px;
+    width: 100%;
+}
+/* Remove a borda azul padrão ao focar no input */
+#pesquisa input:focus-visible{
+    outline: none;
+}
+
+/* Botão do formulário sem fundo e com cursor de mão */
+#pesquisa button{
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+/* Título do clima centralizado e destacado */
+#weather #title{
+    text-align: center;
+    margin-bottom: 10px;
+    font-weight: 700;
+    color: #372f2f;
+}
+
+/* Bloco principal da temperatura, com fundo azul e texto branco */
+#temp{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    justify-content: space-around;
+    padding: 15px;
+    border-radius: 15px;
+    background: linear-gradient(90deg, #5a7cdc, #606dde);
+    color: #fff;
+}
+
+/* Ícone do clima com sombra leve */
+#temp_img{
+    filter: drop-shadow(2px 2px 2px rgba(0,0,0,0.2));
+}
+
+/* Valor da temperatura grande e em negrito */
+#temp_value{
+    font-size: 50px;
+    font-weight: bold;
+    line-height: 55px;
+}
+
+/* Descrição do clima com destaque e primeira letra maiúscula */
+#temp_description{
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+/* Bloco das outras informações do clima em grid */
+#other_infos{
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+/* Cada info (máxima, mínima, umidade, vento) com fundo branco e sombra */
+#other_infos .info{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #fff;
+    padding: 4px 10px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.2);
+    justify-content: start;
+}
+
+/* Título de cada info menor e em negrito */
+#other_infos .info h2{
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Ícones das infos com tamanho e alinhamento */
+#other_infos .info i{
+    font-size: 20px;
+    text-align: center;
+    width: 20%;
+}
+
+#temp_max_icon{
+     color: #8B0000;
+}
+#temp_min_icon{
+     color: #5eecee;
+}
+#humidity_icon{
+    color: #000080; 
+}
+#wind_icon{
+    color: rgb(173, 173, 173); 
+}
